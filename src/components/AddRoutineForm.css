@@ -1,0 +1,42 @@
+/* === AddRoutineForm === */
+.add-routine-form {
+  background: #b80000;
+  border-radius: 30px;
+  padding: 20px;
+  margin: 40px auto 20px;
+  width: 90%;
+  max-width: 1000px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+.add-routine-form select,
+.add-routine-form input {
+  flex: 1;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+.add-routine-form .buttons {
+  display: flex;
+  gap: 10px;
+}
+
+.add-routine-form button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  background: #e60000;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.add-routine-form button:hover {
+  background: #990000;
+}

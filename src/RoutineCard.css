@@ -1,0 +1,31 @@
+.routine-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 15px;
+  border-radius: 8px;
+  background: #f8f8f8;
+  transition: 0.3s;
+}
+
+.routine-card.done {
+  background: #d4ffd4;
+  text-decoration: line-through;
+}
+
+.routine-card .actions {
+  display: flex;
+  gap: 10px;
+}
+
+.routine-card button {
+  padding: 5px 10px;
+  border: none;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.routine-card button.delete {
+  background: crimson;
+  color: white;
+}
